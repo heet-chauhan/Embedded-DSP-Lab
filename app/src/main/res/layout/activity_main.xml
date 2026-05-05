@@ -1,0 +1,116 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111111">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Karaoke Voice/Music Separator"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="READY"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/recordButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="RECORD"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/processButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PROCESS"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/playOriginalButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PLAY ORIGINAL"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/playVocalsButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PLAY VOCALS"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/playMusicButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PLAY MUSIC"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp" />
+        <Button
+            android:id="@+id/playRobotVocalsButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PLAY ROBOT VOCALS"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/playRobotMixButton"
+            android:layout_width="240dp"
+            android:layout_height="60dp"
+            android:text="PLAY ROBOT + MUSIC"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/pitchText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pitch Shift: 0 semitones"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginBottom="8dp" />
+
+        <SeekBar
+            android:id="@+id/pitchSlider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="24"
+            android:progress="12"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/infoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Record a short song sample, process it, then play original, vocals, or music."
+            android:textColor="#CCCCCC"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</ScrollView>
